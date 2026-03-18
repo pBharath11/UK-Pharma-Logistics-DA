@@ -59,6 +59,7 @@ I created a synthetic dataset (200,000 shipments over a year) to simulate real-w
 ---
 
 ## Dashboard Preview
+![dashboard_page1](https://github.com/user-attachments/assets/ea80b5e8-10c4-46b1-87e6-10ed5ae2b265)
+![dashboard_page2](https://github.com/user-attachments/assets/03b3aae0-ece8-4b12-a4ff-c1fd4149f2d2)
 
-![Operations Overview](images/dashboard_page1.png)  
-![Cost & Risk Analysis](images/dashboard_page2.png)
+
